@@ -1,0 +1,9 @@
+# npm dependencies and logs
+/node_modules/
+npm-debug.log*
+
+# Gulp build output
+/dist/
+
+# macOS metadata
+.DS_Store

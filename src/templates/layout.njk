@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{% endblock %}｜甜點電商</title>
+
+    <!-- favicon -->
+    <link rel="icon" href="images/fav/favicon.ico">
+    <link rel="bookmark" href="images/fav/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/fav/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/fav/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/fav/favicon-16x16.png">
+    <link rel="manifest" href="images/fav/site.webmanifest">
+    <link rel="mask-icon" href="images/fav/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#00aba9">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/fav/android-chrome-192x192.png">
+
+    <!-- icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- style -->
+    <link rel="stylesheet" href="css/all.css">
+</head>
+<body cz-shortcut-listen="true">
+
+    <!-- 頂部選單 -->
+    {% include "marco/header.njk" %}
+
+    <!-- 主要區塊 -->
+    <main class="flex-shrink-0">
+        {% block content %}{% endblock %}
+    </main> 
+
+    <!-- 置底區塊 -->
+    {% include "marco/footer.njk" %}
+    
+    {# <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script> #}
+    <script src="js/all.js"></script>
+</body>
+</html>
